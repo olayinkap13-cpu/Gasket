@@ -6,6 +6,16 @@
 
 > **Status:** early development (first version).
 
+<p align="center">
+  <a href="https://olayinkap13-cpu.github.io/Gasket/"><img src="assets/open-button.png" alt="Open Gasket" width="220"></a>
+</p>
+
+<p align="center">
+  <img src="assets/screenshot.png" alt="Gasket showing example contacts, one due for a catch-up" width="320">
+</p>
+
+<p align="center"><em>Shown with example data.</em></p>
+
 ## What it does
 
 - Save professional contacts: name, role, workplace and how you met
