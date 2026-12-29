@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gasket: career connections</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><img src="assets/logo.svg" alt="" width="48" height="48"><div><h1>Gasket</h1><p>Career connections for healthcare professionals</p></div></header>
+<main>
+<p class="note">Your contacts stay in this browser only. Don't enter patient information.</p>
+<form id="form">
+  <h2 id="formTitle">Add a contact</h2>
+  <label>Name<input name="name" required></label>
+  <label>Role<input name="role" placeholder="e.g. ICU nurse"></label>
+  <label>Workplace<input name="workplace"></label>
+  <label>How you met<input name="met"></label>
+  <label>Follow up on<input name="followUp" type="date"></label>
+  <div class="row"><button>Save contact</button><button type="button" id="cancel" class="ghost" hidden>Cancel</button></div>
+  <p id="error" role="alert"></p>
+</form>
+<input id="search" type="search" placeholder="Search contacts" aria-label="Search contacts">
+<h2>Due for a catch-up</h2><ul id="due"></ul>
+<h2>Everyone else</h2><ul id="others"></ul>
+<div class="row"><button id="export" class="ghost">Back up contacts</button><label class="ghost file">Restore backup<input id="import" type="file" accept=".json,application/json"></label></div>
+</main>
+<script src="contacts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

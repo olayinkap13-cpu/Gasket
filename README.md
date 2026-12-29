@@ -4,7 +4,26 @@
 
 **Gasket helps healthcare professionals navigate career connections.**
 
-> **Status:** early development. Code is not yet published.
+> **Status:** early development (first version).
+
+## What it does
+
+- Save professional contacts: name, role, workplace and how you met
+- See who is due for a catch-up
+- Search, edit and delete contacts
+- Back up and restore your list
+
+Contacts are stored only in your browser. Do not enter patient information.
+
+## Run it
+
+Download the repository and open `index.html` in a browser. No installation or account needed.
+
+To run the tests (Node 18+): `node --test`
+
+## Licence
+
+[MIT](LICENSE)
 
 ## Why Gasket
 
